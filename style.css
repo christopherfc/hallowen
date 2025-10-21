@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    padding: 20px;
+}
+#containerEdit {
+    position: relative;
+}
+#containerEdit > img:first-of-type {
+    width: 100%;
+    height: auto;
+}
+#containerEdit > img:last-of-type {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55%;
+    height: auto;
+    aspect-ratio: 1;
+    overflow: hidden;
+    top: 50vw;
+    filter: grayscale(100%);
+}
+#containerEdit > h2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 70%;
+    font-family: 'Chewy', sans-serif;
+    font-size: 12vw;
+    text-transform: uppercase;
+}
+/* ---------- CONTROLS HALLOWEEN STYLE ---------- */
+#controls {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(145deg, #1c1c1c, #262626);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255, 140, 0, 0.4);
+  width: 100%;
+  margin-inline: auto;
+  transition: all 0.3s ease;
+}
+
+#controls:hover {
+  box-shadow: 0 0 30px rgba(255, 166, 0, 0.6);
+  transform: translateY(-3px);
+}
+
+#controls label {
+  font-family: 'Chewy', cursive;
+  font-size: 1.2rem;
+  color: #ffb347;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+#controls input[type="file"],
+#controls input[type="text"] {
+  margin-top: 8px;
+  padding: 10px 14px;
+  width: 100%;
+  font-size: 1rem;
+  background-color: #2a2a2a;
+  border: 2px solid #ff8c00;
+  border-radius: 8px;
+  color: #fff;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+#controls input[type="file"]::file-selector-button {
+  background-color: #ff8c00;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+#controls input[type="file"]::file-selector-button:hover {
+  background-color: #ffb347;
+  color: #000;
+}
+
+#controls input[type="text"]:focus {
+  border-color: #ffb347;
+  box-shadow: 0 0 8px #ffb347;
+}
+
+#controls button {
+  background: linear-gradient(90deg, #ff8c00, #ffb347);
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  font-family: 'Chewy', cursive;
+  font-size: 1.3rem;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(255, 140, 0, 0.5);
+  transition: all 0.25s ease;
+}
+
+#controls button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 140, 0, 0.7);
+  background: linear-gradient(90deg, #ffa500, #ffd580);
+}
